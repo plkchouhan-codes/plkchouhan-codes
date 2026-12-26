@@ -37,7 +37,7 @@ I'm a Computer Science student passionate about programming, problem-solving and
 
 ## 📂 Featured Repositories
 
-- [Java-practice](https://github.com/plkchouhan-codes/Java-practice) – Java programming practice.
+- [Java-practice](https://github.com/plkchouhan-codes/Java_practice) – Java programming practice.
 - [Python-Practice](https://github.com/plkchouhan-codes/python-practice) – Python learning and exercises.
 
 ## 🌐 Connect With Me
