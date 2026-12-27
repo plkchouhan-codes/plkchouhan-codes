@@ -1,56 +1,33 @@
 # Hi there, I'm Palak Chouhan 👋
 
-🎓 B.Tech Computer Science Engineering Student  
-💻 Aspiring Software Developer
+🎓 B.Tech Computer Science Engineering student  
+💻 Aspiring software developer
 
-Welcome to my GitHub profile!
+I enjoy programming and problem-solving. Right now I'm strengthening my Java and practising Data Structures & Algorithms.
 
-I'm a Computer Science student passionate about programming, problem-solving and learning new technologies. Currently, I'm strengthening my Java skills and practising Data Structures & Algorithms to build a strong foundation in software development.
+## ⭐ Featured Project
 
-## 🚀 Currently Learning
+**[PhishGuard](https://github.com/plkchouhan-codes/python-practice/tree/main/phishguard)**: a Python command-line tool that checks URLs for common phishing signs, gives a risk score and saves scan history.
 
-- Java Programming
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- SQL & DBMS
-- Software Development Fundamentals
+## 📂 Repositories
 
-## 🛠️ Technical Skills
+- [Java-practice](https://github.com/plkchouhan-codes/Java_practice): DSA and LeetCode solutions in Java
+- [Python-Practice](https://github.com/plkchouhan-codes/python-practice): Python exercises and small programs
 
-**Programming Languages:** Java, C, C++, Python
+## 🛠️ Skills
 
-**Web Technologies:** HTML, CSS
-
-**Database:** MySQL
-
-**Tools:** Git, GitHub, VS Code
-
-**Core Concepts:** DSA, OOP, DBMS, Linux Fundamentals
-
-## 📌 My Focus Areas
-
-- Solving coding problems regularly.
-- Improving logical thinking and problem-solving.
-- Building practical programming projects.
-- Learning new development concepts.
-- Improving through consistent practice.
-
-## 📂 Featured Repositories
-
-- [Java-practice](https://github.com/plkchouhan-codes/Java_practice) – Java programming practice.
-- [Python-Practice](https://github.com/plkchouhan-codes/python-practice) – Python learning and exercises.
+- **Languages:** Java, C, C++, Python
+- **Web:** HTML, CSS
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code
+- **Core concepts:** DSA, OOP, DBMS, SQL, Linux fundamentals
 
 ## 🌐 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/palak-chouhan-485734338/)
 - [LeetCode](https://leetcode.com/u/Stray_8090/)
 - [GeeksforGeeks](https://www.geeksforgeeks.org/profile/palakchoul3gj)
-- [GitHub](https://github.com/plkchouhan-codes)
 
 ---
 
-### 🌱 My Learning Philosophy
-
-"Small steps every day lead to big improvements."
-
-Thanks for visiting my profile! 😊
+*"Small steps every day lead to big improvements."*
