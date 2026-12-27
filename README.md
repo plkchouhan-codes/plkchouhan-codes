@@ -1,7 +1,7 @@
 # Hi there, I'm Palak Chouhan 👋
 
-🎓 B.Tech Computer Science Engineering student  
-💻 Aspiring software developer
+🎓 3rd-year B.Tech Computer Science Engineering student  
+💻 Aspiring software developer, open to internships
 
 I enjoy programming and problem-solving. Right now I'm strengthening my Java and practising Data Structures & Algorithms.
 
