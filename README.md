@@ -7,7 +7,7 @@ I enjoy programming and problem-solving. Right now I'm strengthening my Java and
 
 ## ⭐ Featured Project
 
-**[PhishGuard](https://github.com/plkchouhan-codes/python-practice/tree/main/phishguard)**: a Python command-line tool that checks URLs for common phishing signs, gives a risk score and saves scan history.
+**[PhishGuard](https://github.com/plkchouhan-codes/PhishGuard)**: a Python command-line tool that checks URLs for common phishing signs, gives a risk score and saves scan history.
 
 ## 📂 Repositories
 
